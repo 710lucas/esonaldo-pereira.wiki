@@ -56,9 +56,9 @@ exemplo:
 
 `Chico vale tudo`
 
-### vale <nmr>
+### vale \<nmr\>
 
-ao usar o comando `vale <nmr>`, o valor numérico da variável fica igual ao <nmr> informado
+ao usar o comando `vale \<nmr\>`, o valor numérico da variável fica igual ao \<nmr\> informado
 
 exemplo:
 
@@ -68,9 +68,9 @@ exemplo:
 
 ## Outras operações:
 
-### disse: <frase>
+### disse: \<frase\>
 
-ao usar o comando `disse: <frase>`, o valor de texto da variável é igual à <frase> informada, pode conter espaços
+ao usar o comando `disse: \<frase\>`, o valor de texto da variável é igual à \<frase\> informada, pode conter espaços
 
 obs: use \n para quebrar a linha, seria como apertar a tecla Enter no teclado ao digitar
 
@@ -78,9 +78,9 @@ exemplo:
 
 `Chico disse: Bom dia :)`
 
-### pergunta: <frase>
+### pergunta: \<frase\>
 
-ao usar o comando `pergunta: <frase>`, o programa pede para o usuário inserir um valor, o valor que será inserido, depende do tipo da variável no momento, a <frase> será exibida ao usuário, informando-o do que digitar, a <frase> é opcional.
+ao usar o comando `pergunta: \<frase\>`, o programa pede para o usuário inserir um valor, o valor que será inserido, depende do tipo da variável no momento, a \<frase\> será exibida ao usuário, informando-o do que digitar, a \<frase\> é opcional.
 
 exemplo:
 
@@ -105,9 +105,9 @@ exemplo:
 
 `Chico respondeu`    Imprime 1 na tela
 
-### <x> e <y> é igual ao que, <z>?
+### \<x\> e \<y\> é igual ao que, \<z\>?
 
-Ao usar o comando `<x> e <y> é igual ao que, <z>?`, o programa irá somar as variáveis x e y e armazenar o resultado em z
+Ao usar o comando `\<x\> e \<y\> é igual ao que, \<z\>?`, o programa irá somar as variáveis x e y e armazenar o resultado em z
 
 exemplo:
 
@@ -124,9 +124,9 @@ Chico e Birina é igual ao que, Melancia?
 ```
 Melancia termina com o valor 42
 
-### <x> entre <y> e <z>, qual é a diferença?
+### \<x\> entre \<y\> e \<z\>, qual é a diferença?
 
-ao usar o comando `<x> entre <y> e <z>, qual é a diferença?`, o programa subtrai as variáveis <y> e <z> e armazena o valor do resultado em <x>
+ao usar o comando `\<x\> entre \<y\> e \<z\>, qual é a diferença?`, o programa subtrai as variáveis \<y\> e \<z\> e armazena o valor do resultado em \<x\>
 
 exemplo:
 
@@ -146,9 +146,9 @@ Melancia termina com valor numérico igual a 42
 
 ## Comparações de variáveis
 
-### <x> what is the brother <y> ou <z>?
+### \<x\> what is the brother \<y\> ou \<z\>?
 
-Ao usar o comando `<x> what is the brother <y> ou <z>?`, o programa verifica se y é maior que z
+Ao usar o comando `\<x\> what is the brother \<y\> ou \<z\>?`, o programa verifica se y é maior que z
 
 caso y>z:
 
@@ -179,9 +179,9 @@ maior respondeu -> imprime o valor 1
 
 maior is good -> imprime o nome da maior variável (Chico)
 
-### <x> what is the sister <y> ou <z>?
+### \<x\> what is the sister \<y\> ou \<z\>?
 
-Ao usar o comando `<x> what is the sister <y> ou <z>?`, o programa verifica se y é menor que z
+Ao usar o comando `\<x\> what is the sister \<y\> ou \<z\>?`, o programa verifica se y é menor que z
 
 caso y<z:
 
