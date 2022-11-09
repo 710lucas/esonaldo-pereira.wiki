@@ -87,3 +87,129 @@ exemplo:
 `Chico is the sister` muda a variável para valor de texto
 `Chico pergunta: Insira seu nome:` a frase "insira seu nome" será exibida para o usuario, o valor que ela escrever será armazenado como valor de texto na variável Chico
 
+### respondeu
+
+ao usar o comando `respondeu`, o programa ira imprimir na tela o valor da variável, o valor que ele irá imprimir dependerá do tipo de variável no momento
+
+exemplo:
+
+`Chico is the sister`  -> muda o tipo de variável para texto
+
+`Chico disse: ola`
+
+`Chico respondeu`    Imprime "ola" na tela
+
+`Chico vale tudo`
+
+`Chico is the brother`  -> muda o tipo de variável para numérico 
+
+`Chico respondeu`    Imprime 1 na tela
+
+### <x> e <y> é igual ao que, <z>?
+
+Ao usar o comando `<x> e <y> é igual ao que, <z>?`, o programa irá somar as variáveis x e y e armazenar o resultado em z
+
+exemplo:
+
+```
+Chico is the brother
+Birina is the brother
+
+Chico vale 40
+Birina vale 2
+
+Melancia is the brother
+
+Chico e Birina é igual ao que, Melancia?
+```
+Melancia termina com o valor 42
+
+### <x> entre <y> e <z>, qual é a diferença?
+
+ao usar o comando `<x> entre <y> e <z>, qual é a diferença?`, o programa subtrai as variáveis <y> e <z> e armazena o valor do resultado em <x>
+
+exemplo:
+
+```
+Chico is the brother
+Birina is the brother
+Melancia is the brother
+
+Chico vale 44
+Melancia vale 2
+
+Melancia, entre Chico e Birina, qual é a diferença?
+```
+Melancia termina com valor numérico igual a 42
+
+-----
+
+## Comparações de variáveis
+
+### <x> what is the brother <y> ou <z>?
+
+Ao usar o comando `<x> what is the brother <y> ou <z>?`, o programa verifica se y é maior que z
+
+caso y>z:
+
+  - X fica com valor numérico 1
+
+  - X fica com nome de variável Y
+
+caso y<z:
+
+  - X fica com valor numérico 0
+
+  - X fica com nome de variável Z
+
+exemplo:
+
+```
+Birina is the brother
+Chico is the brother
+maior is the brother
+Chico vale 25
+Birina vale 5
+
+maior what is the brother Chico ou Birina?
+maior respondeu
+maior is good
+```
+maior respondeu -> imprime o valor 1
+
+maior is good -> imprime o nome da maior variável (Chico)
+
+### <x> what is the sister <y> ou <z>?
+
+Ao usar o comando `<x> what is the sister <y> ou <z>?`, o programa verifica se y é menor que z
+
+caso y<z:
+
+  - X fica com valor numérico 1
+
+  - X fica com nome de variável Y
+
+caso y>z:
+
+  - X fica com valor numérico 0
+
+  - X fica com nome de variável Z
+
+exemplo:
+
+```
+Birina is the brother
+Chico is the brother
+maior is the brother
+Chico vale 25
+Birina vale 5
+
+maior what is the sister Chico ou Birina?
+maior respondeu
+maior is good
+```
+maior respondeu -> imprime o valor 0
+
+maior is good -> imprime o nome da menor variável (Birina)
+
+  
