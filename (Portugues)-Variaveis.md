@@ -8,7 +8,7 @@ Como foi explicado na pagina inicial, uma variável pode ter 3 valores **simulta
 
 - valor de outra variável (indica o **nome** de outra variável no código)
 
-## Como mudar o tipo de variável que será usado: 
+## Como inicializar uma variável e mudar o tipo dela:
 
 ### is the brother
 
