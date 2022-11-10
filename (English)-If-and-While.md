@@ -26,7 +26,7 @@ Melancia will only print it's content if Chico > Birina
 
 ## Eu não vou parar de mesclar / enquanto \<x\> assim continuar (while)
 
-The program will execute the code between `eu não vou parar de mesclar` and `enquanto \<x\> assim continuar`, wihle the numeric value of x is equals 1
+The program will execute the code between `eu não vou parar de mesclar` and `enquanto \<x\> assim continuar`, while the numeric value of x is equals 1
 
 Example:
 
