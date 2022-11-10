@@ -226,4 +226,6 @@ maior respondeu -> imprime o valor 0
 
 maior is good -> imprime o nome da menor variável (Birina)
 
-  
+### \<x\> fale o que quiser com \<y\>
+
+ao usar esse comando, o valor textual é comparado entre x e y, caso seja igual, o valor numérico de x fica 1, caso seja falso, o valor numérico fica 0
