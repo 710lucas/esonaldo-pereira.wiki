@@ -64,6 +64,20 @@ exemplo:
 
 `Chico vale 42`
 
+### \<x\> vamos procurar viver em igualdade com \<y\>
+
+ao usar o comando `\<x\> vamos procurar viver em igualdade com \<y\>`, o valor numérico de \<x\> fica igual ao valor numérico de \<y\>
+
+exemplo:
+
+```
+Chico is the brother
+Chico vale 6
+
+Birina is the brother
+Birina, vamos procurar viver em igualdade com Chico
+``` 
+
 -----
 
 ## Outras operações:
