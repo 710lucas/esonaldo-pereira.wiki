@@ -1,8 +1,8 @@
 # Estrutura condicional (if)
 
-## voce quer ser tudo, \<x\> e não é de nada
+## você quer ser tudo, \<x\> e não é de nada
 
-Ao o usar o comando `voce quer ser tudo \<x\>`, o código entre `voce quer ser tudo` e `e não é de nada` só é executado caso o valor numérico de x seja 1
+Ao o usar o comando `você quer ser tudo \<x\>`, o código entre `você quer ser tudo` e `e não é de nada` só é executado caso o valor numérico de x seja 1
 
 exemplo:
 
@@ -15,7 +15,7 @@ Birina vale 40
 maior is the brother
 maior what is the brother, Chico ou Birina?
 
-voce quer ser tudo, maior
+você quer ser tudo, maior
 Melancia is the sister
 Melancia disse: Chico é maior do que birina
 Melancia respondeu
