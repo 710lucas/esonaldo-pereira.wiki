@@ -1,8 +1,8 @@
 # Conditional control structure (if)
 
-## voce quer ser tudo, \<x\> e não é de nada
+## você quer ser tudo, \<x\> e não é de nada
 
-When using the command `voce quer ser tudo \<x\>`, the code between `voce quer ser tudo` and `e não é de nada` is only executed if the numeric value of x is 1
+When using the command `você quer ser tudo \<x\>`, the code between `você quer ser tudo` and `e não é de nada` is only executed if the numeric value of x is 1
 
 Example:
 
@@ -15,7 +15,7 @@ Birina vale 40
 maior is the brother
 maior what is the brother, Chico ou Birina?
 
-voce quer ser tudo, maior
+você quer ser tudo, maior
 Melancia is the sister
 Melancia disse: Chico é maior do que birina
 Melancia respondeu
