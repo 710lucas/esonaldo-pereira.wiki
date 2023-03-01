@@ -24,9 +24,11 @@ e não é de nada
 Melancia will only print it's content if Chico > Birina
 
 
-## Eu não vou parar de mesclar / enquanto \<x\> assim continuar (while)
+## Eu não vou parar de mesclar / enquanto \<x\> assim continuar (do while)
 
 The program will execute the code between `eu não vou parar de mesclar` and `enquanto \<x\> assim continuar`, while the numeric value of x is equals 1
+
+it behaves like a do while
 
 Example:
 
