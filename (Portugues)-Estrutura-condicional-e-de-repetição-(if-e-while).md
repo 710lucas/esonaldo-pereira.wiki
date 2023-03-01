@@ -23,9 +23,11 @@ e não é de nada
 ```
 
 
-## Eu não vou parar de mesclar / enquanto \<x\> assim continuar (while)
+## Eu não vou parar de mesclar / enquanto \<x\> assim continuar (do while)
 
 O programa executa o código entre `eu não vou parar de mesclar` e `enquanto \<x\> assim continuar`, enquanto o valor numérico de x for 1
+
+funciona como um do while
 
 exemplo:
 
