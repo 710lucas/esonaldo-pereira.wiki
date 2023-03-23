@@ -86,6 +86,8 @@ Birina, vamos procurar viver em igualdade com Chico
 
 When using the `disse: \<frase\>` command, the text value of the variable is equals the \<frase\> that was passed, it can contain espaces and you can use \n to break lines
 
+[espaço] can be used to represent a blank space
+
 example:
 
 `Chico disse: Bom dia :)`
