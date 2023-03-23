@@ -88,6 +88,8 @@ ao usar o comando `disse: \<frase\>`, o valor de texto da variável é igual à 
 
 obs: use \n para quebrar a linha, seria como apertar a tecla Enter no teclado ao digitar
 
+[espaço] pode ser usado como um espaço em branco
+
 exemplo:
 
 `Chico disse: Bom dia :)`
